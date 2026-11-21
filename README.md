@@ -19,18 +19,19 @@ Du ska se att alla tester är gröna.
 
 ## Kommandon
 
-| Kommando                   | Vad det gör                                   |
-| -------------------------- | --------------------------------------------- |
-| `npm start`                | Startar servern på http://localhost:3000      |
-| `npm test`                 | Kör enhets- och integrationstester            |
-| `npm run test:enhet`       | Kör bara enhetstesterna                       |
-| `npm run test:integration` | Kör bara integrationstesterna                 |
-| `npm run test:e2e`         | Kör e2e-testerna i en webbläsare (Playwright) |
-| `npm run test:instabila`   | Kör testerna som teamet stängde av            |
-| `npm run test:mutation`    | Kör mutationstest på `src/pris.ts`            |
-| `npm run fordelning`       | Visar hur testerna fördelar sig på nivåerna   |
-| `npm run typecheck`        | Typkontroll                                   |
-| `npm run lint`             | Kodstandard                                   |
+| Kommando                   | Vad det gör                                         |
+| -------------------------- | --------------------------------------------------- |
+| `npm start`                | Startar servern på http://localhost:3000            |
+| `npm test`                 | Kör enhets- och integrationstester                  |
+| `npm run test:enhet`       | Kör bara enhetstesterna                             |
+| `npm run test:integration` | Kör bara integrationstesterna                       |
+| `npm run test:e2e`         | Kör e2e-testerna i en webbläsare (Playwright)       |
+| `npm run test:instabila`   | Kör testerna som teamet stängde av                  |
+| `npm run test:mutation`    | Kör mutationstest på `src/pris.ts`                  |
+| `npm run test:tackning`    | Kör testerna och visar hur stor del av koden de kör |
+| `npm run fordelning`       | Visar hur testerna fördelar sig på nivåerna         |
+| `npm run typecheck`        | Typkontroll                                         |
+| `npm run lint`             | Kodstandard                                         |
 
 Första gången du kör e2e-testerna behöver Playwright en webbläsare:
 
