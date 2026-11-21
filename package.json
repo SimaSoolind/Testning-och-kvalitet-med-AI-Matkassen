@@ -17,7 +17,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "test:tackning": "vitest run --coverage",
-    "upprepa": "tsx verktyg/upprepa.ts"
+    "upprepa": "tsx verktyg/upprepa.ts",
+    "logg": "tsx verktyg/logg.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
