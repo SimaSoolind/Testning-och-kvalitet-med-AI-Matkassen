@@ -16,7 +16,8 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "test:tackning": "vitest run --coverage"
+    "test:tackning": "vitest run --coverage",
+    "upprepa": "tsx verktyg/upprepa.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
