@@ -1,0 +1,207 @@
+{"ts":"2026-11-08T21:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:04:39.324Z","tjanst":"avisering","niva":"info","korrelationsId":"req-57aba7","handelse":"meddelande_skickat","kundId":"k-2042","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:09:08.546Z","tjanst":"avisering","niva":"info","korrelationsId":"req-c3a6ac","handelse":"meddelande_skickat","kundId":"k-2039","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:10:07.543Z","tjanst":"avisering","niva":"varning","korrelationsId":"req-41a512","handelse":"smtp_langsam","vantadeMs":1944}
+{"ts":"2026-11-08T21:10:07.843Z","tjanst":"avisering","niva":"info","korrelationsId":"req-41a512","handelse":"meddelande_skickat","kundId":"k-2161","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:15:10.858Z","tjanst":"avisering","niva":"info","korrelationsId":"req-6fbb61","handelse":"meddelande_skickat","kundId":"k-2624","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:18:38.210Z","tjanst":"avisering","niva":"info","korrelationsId":"req-01362d","handelse":"meddelande_skickat","kundId":"k-2474","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:23:28.208Z","tjanst":"avisering","niva":"info","korrelationsId":"req-15979c","handelse":"meddelande_skickat","kundId":"k-2896","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:25:54.319Z","tjanst":"avisering","niva":"info","korrelationsId":"req-e4ce96","handelse":"meddelande_skickat","kundId":"k-2648","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:26:39.690Z","tjanst":"avisering","niva":"info","korrelationsId":"req-5bbedf","handelse":"meddelande_skickat","kundId":"k-2342","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:27:09.997Z","tjanst":"avisering","niva":"info","korrelationsId":"req-94338b","handelse":"meddelande_skickat","kundId":"k-2062","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:27:14.352Z","tjanst":"avisering","niva":"info","korrelationsId":"req-35a338","handelse":"meddelande_skickat","kundId":"k-2978","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:29:13.451Z","tjanst":"avisering","niva":"info","korrelationsId":"req-41479b","handelse":"meddelande_skickat","kundId":"k-2747","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:33:28.305Z","tjanst":"avisering","niva":"info","korrelationsId":"req-9838c5","handelse":"meddelande_skickat","kundId":"k-2662","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-08T21:35:07.901Z","tjanst":"avisering","niva":"info","korrelationsId":"req-0921c6","handelse":"meddelande_skickat","kundId":"k-2447","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:37:32.022Z","tjanst":"avisering","niva":"varning","korrelationsId":"req-84f201","handelse":"smtp_langsam","vantadeMs":1987}
+{"ts":"2026-11-08T21:37:32.322Z","tjanst":"avisering","niva":"info","korrelationsId":"req-84f201","handelse":"meddelande_skickat","kundId":"k-2723","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:38:58.064Z","tjanst":"avisering","niva":"info","korrelationsId":"req-f9e35c","handelse":"meddelande_skickat","kundId":"k-2779","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:39:50.773Z","tjanst":"avisering","niva":"info","korrelationsId":"req-d2bd74","handelse":"meddelande_skickat","kundId":"k-2031","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:47:32.673Z","tjanst":"avisering","niva":"info","korrelationsId":"req-16dddd","handelse":"meddelande_skickat","kundId":"k-2530","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:48:48.459Z","tjanst":"avisering","niva":"info","korrelationsId":"req-070e55","handelse":"meddelande_skickat","kundId":"k-2844","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:51:14.220Z","tjanst":"avisering","niva":"info","korrelationsId":"req-251f51","handelse":"meddelande_skickat","kundId":"k-2275","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:53:07.262Z","tjanst":"avisering","niva":"info","korrelationsId":"req-17462c","handelse":"meddelande_skickat","kundId":"k-2370","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T21:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T21:59:01.459Z","tjanst":"avisering","niva":"info","korrelationsId":"req-49c1f0","handelse":"meddelande_skickat","kundId":"k-2174","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:02:11.934Z","tjanst":"avisering","niva":"info","korrelationsId":"req-eb675a","handelse":"meddelande_skickat","kundId":"k-2887","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:07:30.210Z","tjanst":"avisering","niva":"info","korrelationsId":"req-149f16","handelse":"meddelande_skickat","kundId":"k-2387","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:09:51.501Z","tjanst":"avisering","niva":"info","korrelationsId":"req-d81be8","handelse":"meddelande_skickat","kundId":"k-2766","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:10:11.881Z","tjanst":"avisering","niva":"info","korrelationsId":"req-43da99","handelse":"meddelande_skickat","kundId":"k-2669","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:18:49.261Z","tjanst":"avisering","niva":"info","korrelationsId":"req-c55c81","handelse":"meddelande_skickat","kundId":"k-2362","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:20:22.424Z","tjanst":"avisering","niva":"info","korrelationsId":"req-b15548","handelse":"meddelande_skickat","kundId":"k-2878","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:21:51.432Z","tjanst":"avisering","niva":"info","korrelationsId":"req-fe9169","handelse":"meddelande_skickat","kundId":"k-2778","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:23:15.605Z","tjanst":"avisering","niva":"info","korrelationsId":"req-082cf0","handelse":"meddelande_skickat","kundId":"k-2274","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:24:46.869Z","tjanst":"avisering","niva":"info","korrelationsId":"req-82b4d5","handelse":"meddelande_skickat","kundId":"k-2774","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:25:46.890Z","tjanst":"avisering","niva":"info","korrelationsId":"req-bc3ac4","handelse":"meddelande_skickat","kundId":"k-2517","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:28:58.992Z","tjanst":"avisering","niva":"info","korrelationsId":"req-6576dc","handelse":"meddelande_skickat","kundId":"k-2653","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:29:19.119Z","tjanst":"avisering","niva":"info","korrelationsId":"req-f393cc","handelse":"meddelande_skickat","kundId":"k-2403","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:29:58.815Z","tjanst":"avisering","niva":"info","korrelationsId":"req-96ab4c","handelse":"meddelande_skickat","kundId":"k-2344","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:31:46.301Z","tjanst":"avisering","niva":"info","korrelationsId":"req-909aeb","handelse":"meddelande_skickat","kundId":"k-2966","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:38:53.744Z","tjanst":"avisering","niva":"info","korrelationsId":"req-dff2a1","handelse":"meddelande_skickat","kundId":"k-2484","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-08T22:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:40:55.589Z","tjanst":"avisering","niva":"info","korrelationsId":"req-9e80bb","handelse":"meddelande_skickat","kundId":"k-2519","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:47:56.220Z","tjanst":"avisering","niva":"info","korrelationsId":"req-3081dd","handelse":"meddelande_skickat","kundId":"k-2478","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:49:00.931Z","tjanst":"avisering","niva":"info","korrelationsId":"req-eb5963","handelse":"meddelande_skickat","kundId":"k-2449","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:52:24.023Z","tjanst":"avisering","niva":"info","korrelationsId":"req-a62b8c","handelse":"meddelande_skickat","kundId":"k-2404","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:53:40.661Z","tjanst":"avisering","niva":"info","korrelationsId":"req-677fc4","handelse":"meddelande_skickat","kundId":"k-2770","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:53:52.120Z","tjanst":"avisering","niva":"info","korrelationsId":"req-aec6f7","handelse":"meddelande_skickat","kundId":"k-2883","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T22:55:38.543Z","tjanst":"avisering","niva":"info","korrelationsId":"req-63a76e","handelse":"meddelande_skickat","kundId":"k-2961","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:56:46.354Z","tjanst":"avisering","niva":"info","korrelationsId":"req-0f0d9a","handelse":"meddelande_skickat","kundId":"k-2262","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:58:07.182Z","tjanst":"avisering","niva":"info","korrelationsId":"req-10ce25","handelse":"meddelande_skickat","kundId":"k-2360","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T22:59:16.200Z","tjanst":"avisering","niva":"info","korrelationsId":"req-be5648","handelse":"meddelande_skickat","kundId":"k-2499","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T23:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:03:45.395Z","tjanst":"avisering","niva":"info","korrelationsId":"req-52240d","handelse":"meddelande_skickat","kundId":"k-2118","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T23:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:05:57.246Z","tjanst":"avisering","niva":"info","korrelationsId":"req-388fb0","handelse":"meddelande_skickat","kundId":"k-2261","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-08T23:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:11:11.012Z","tjanst":"avisering","niva":"info","korrelationsId":"req-f83605","handelse":"meddelande_skickat","kundId":"k-2764","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T23:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:16:07.855Z","tjanst":"avisering","niva":"varning","korrelationsId":"req-b29110","handelse":"smtp_langsam","vantadeMs":1681}
+{"ts":"2026-11-08T23:16:08.155Z","tjanst":"avisering","niva":"info","korrelationsId":"req-b29110","handelse":"meddelande_skickat","kundId":"k-2395","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-08T23:19:54.310Z","tjanst":"avisering","niva":"info","korrelationsId":"req-fc962e","handelse":"meddelande_skickat","kundId":"k-2033","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T23:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:27:32.632Z","tjanst":"avisering","niva":"info","korrelationsId":"req-429882","handelse":"meddelande_skickat","kundId":"k-2907","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T23:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:38:14.991Z","tjanst":"avisering","niva":"info","korrelationsId":"req-9c8d0b","handelse":"meddelande_skickat","kundId":"k-2450","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T23:38:27.624Z","tjanst":"avisering","niva":"info","korrelationsId":"req-b84871","handelse":"meddelande_skickat","kundId":"k-2986","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-08T23:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:46:04.745Z","tjanst":"avisering","niva":"info","korrelationsId":"req-1e4146","handelse":"meddelande_skickat","kundId":"k-2281","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-08T23:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-08T23:57:49.108Z","tjanst":"avisering","niva":"info","korrelationsId":"req-303a45","handelse":"meddelande_skickat","kundId":"k-2615","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 46."}
+{"ts":"2026-11-09T00:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:36:17.138Z","tjanst":"avisering","niva":"info","korrelationsId":"req-a0f5bf","handelse":"meddelande_skickat","kundId":"k-2205","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T00:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T00:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:25:37.035Z","tjanst":"avisering","niva":"info","korrelationsId":"req-a8ad67","handelse":"meddelande_skickat","kundId":"k-2261","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T01:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T01:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T02:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:08:29.623Z","tjanst":"avisering","niva":"info","korrelationsId":"req-61d35e","handelse":"meddelande_skickat","kundId":"k-2660","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T03:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:27:46.273Z","tjanst":"avisering","niva":"info","korrelationsId":"req-d11e6b","handelse":"meddelande_skickat","kundId":"k-2918","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T03:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:36:02.962Z","tjanst":"avisering","niva":"info","korrelationsId":"req-10932d","handelse":"meddelande_skickat","kundId":"k-2786","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T03:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T03:54:11.765Z","tjanst":"avisering","niva":"info","korrelationsId":"req-c37f19","handelse":"meddelande_skickat","kundId":"k-2715","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T03:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T04:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T05:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:29:39.931Z","tjanst":"avisering","niva":"info","korrelationsId":"req-1dd5ba","handelse":"meddelande_skickat","kundId":"k-2685","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T06:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:34:38.387Z","tjanst":"avisering","niva":"info","korrelationsId":"req-c19f81","handelse":"meddelande_skickat","kundId":"k-2896","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T06:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T06:59:28.848Z","tjanst":"avisering","niva":"info","korrelationsId":"req-cee759","handelse":"meddelande_skickat","kundId":"k-2710","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T07:00:17.995Z","tjanst":"avisering","niva":"info","korrelationsId":"req-0cd5ac","handelse":"meddelande_skickat","kundId":"k-2506","mall":"bekraftelse","text":"Din kasse levereras tisdag vecka 47."}
+{"ts":"2026-11-09T07:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:30:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:35:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:40:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:45:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:50:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T07:55:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T08:00:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T08:05:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T08:10:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T08:15:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T08:20:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}
+{"ts":"2026-11-09T08:25:26.000Z","tjanst":"avisering","niva":"info","korrelationsId":"halsa","handelse":"halsokontroll","status":"ok"}

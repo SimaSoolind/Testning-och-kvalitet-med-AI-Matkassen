@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Matkassen – beställ</title>
+    <link rel="stylesheet" href="stil.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Matkassen</h1>
+      <p class="ingress">Beställ senast söndag kväll, så kommer kassen på tisdag.</p>
+
+      <form id="bestall">
+        <fieldset>
+          <legend>Dina uppgifter</legend>
+          <label>Namn <input name="namn" autocomplete="name" required /></label>
+          <label>E-post <input name="epost" type="text" autocomplete="email" required /></label>
+          <label>Postnummer <input name="postnummer" inputmode="numeric" required /></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Din beställning</legend>
+          <label
+            >Kasse
+            <select name="kasse"></select
+          ></label>
+          <label>Antal <input name="antal" type="number" value="1" /></label>
+          <label
+            >Leveransvecka
+            <select name="vecka"></select
+          ></label>
+          <label>Rabattkod <input name="rabattkod" /></label>
+        </fieldset>
+
+        <button type="submit">Beställ</button>
+      </form>
+
+      <p id="felmeddelande" role="alert" hidden></p>
+
+      <section id="kvitto" aria-label="Kvitto" hidden>
+        <h2>Tack för din beställning</h2>
+        <dl>
+          <dt>Beställning</dt>
+          <dd data-falt="id"></dd>
+          <dt>Leveransvecka</dt>
+          <dd data-falt="vecka"></dd>
+          <dt>Delsumma</dt>
+          <dd data-falt="delsumma"></dd>
+          <dt>Rabatt</dt>
+          <dd data-falt="rabatt"></dd>
+          <dt>Frakt</dt>
+          <dd data-falt="frakt"></dd>
+          <dt>Att betala</dt>
+          <dd data-falt="attBetala"></dd>
+          <dt>Varav moms</dt>
+          <dd data-falt="moms"></dd>
+          <dt>Status</dt>
+          <dd data-falt="status"></dd>
+        </dl>
+        <button type="button" id="avboka">Avboka</button>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,237 @@
+openapi: 3.0.3
+info:
+  title: Matkassen
+  version: 1.0.0
+  description: >
+    API för att registrera kunder och beställa matkassar.
+    Alla belopp anges i hela ören. Fel besvaras med en kropp av typen Fel.
+servers:
+  - url: http://localhost:3000
+
+paths:
+  /kassar:
+    get:
+      summary: Lista kassarna som går att beställa
+      responses:
+        '200':
+          description: Alla kassar
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Kasse' }
+
+  /leveransveckor:
+    get:
+      summary: Lista de närmaste leveransveckorna som går att beställa till
+      responses:
+        '200':
+          description: Tre ISO-veckor, den närmaste först
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { type: string, example: 2026-W46 }
+
+  /kunder:
+    post:
+      summary: Registrera en kund
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/NyKund' }
+      responses:
+        '201':
+          description: Kunden är skapad
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Kund' }
+        '400':
+          description: >
+            Uppgifterna är ogiltiga. Felkoder: NAMN_SAKNAS, OGILTIG_EPOST,
+            OGILTIGT_POSTNUMMER, UTANFOR_LEVERANSOMRADE.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+        '409':
+          description: E-postadressen hör redan till en kund. Felkod EPOST_FINNS.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+
+  /kunder/{id}:
+    get:
+      summary: Hämta en kund
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, example: k-1001 } }
+      responses:
+        '200':
+          description: Kunden
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Kund' }
+        '404':
+          description: Kunden finns inte. Felkod KUND_SAKNAS.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+
+  /bestallningar:
+    post:
+      summary: Lägg en beställning
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/NyBestallning' }
+      responses:
+        '201':
+          description: Beställningen är skapad och betald
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Bestallning' }
+        '400':
+          description: >
+            Beställningen är ogiltig. Felkoder: OKAND_KASSE, OGILTIGT_ANTAL, OGILTIG_VECKA,
+            OKAND_RABATTKOD, RABATTKOD_UTGANGEN, RABATTKOD_BARA_FORSTA.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+        '404':
+          description: Kunden finns inte. Felkod KUND_SAKNAS.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+        '409':
+          description: Bryttiden för leveransveckan har passerat. Felkod BRYTTID_PASSERAD.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+        '502':
+          description: Betaltjänsten svarar inte. Ingen beställning är skapad. Felkod BETALTJANST_SVARAR_INTE.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+
+  /bestallningar/{id}:
+    parameters:
+      - { name: id, in: path, required: true, schema: { type: string, example: b-5001 } }
+    get:
+      summary: Hämta en beställning
+      responses:
+        '200':
+          description: Beställningen
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Bestallning' }
+        '404':
+          description: Beställningen finns inte. Felkod BESTALLNING_SAKNAS.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+    delete:
+      summary: Avboka en beställning
+      responses:
+        '200':
+          description: Beställningen är avbokad och beloppet återbetalt
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Bestallning' }
+        '404':
+          description: Beställningen finns inte. Felkod BESTALLNING_SAKNAS.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+        '409':
+          description: Bryttiden för leveransveckan har passerat. Felkod BRYTTID_PASSERAD.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Fel' }
+
+  /plocklista:
+    get:
+      summary: Det köket ska packa för en leveransvecka
+      parameters:
+        - { name: vecka, in: query, required: true, schema: { type: string, example: 2026-W46 } }
+      responses:
+        '200':
+          description: Alla betalda beställningar för veckan
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Bestallning' }
+
+components:
+  schemas:
+    Fel:
+      type: object
+      required: [fel]
+      properties:
+        fel: { type: string, example: OGILTIGT_ANTAL }
+
+    Kasse:
+      type: object
+      required: [id, namn, prisOre, portioner]
+      properties:
+        id: { type: string, enum: [snabb, vego, familj] }
+        namn: { type: string }
+        prisOre: { type: integer, example: 54900 }
+        portioner: { type: integer }
+
+    NyKund:
+      type: object
+      required: [namn, epost, postnummer]
+      properties:
+        namn: { type: string, example: Anna Svensson }
+        epost: { type: string, example: anna@example.com }
+        postnummer: { type: string, example: '11455' }
+        allergier:
+          type: array
+          items: { type: string }
+
+    Kund:
+      allOf:
+        - $ref: '#/components/schemas/NyKund'
+        - type: object
+          required: [id]
+          properties:
+            id: { type: string, example: k-1001 }
+
+    NyBestallning:
+      type: object
+      required: [kundId, kasse, antal, vecka]
+      properties:
+        kundId: { type: string, example: k-1001 }
+        kasse: { type: string, enum: [snabb, vego, familj] }
+        antal: { type: integer, minimum: 1, maximum: 3 }
+        vecka: { type: string, example: 2026-W46 }
+        rabattkod: { type: string, example: VALKOMMEN20 }
+
+    Bestallning:
+      allOf:
+        - $ref: '#/components/schemas/NyBestallning'
+        - type: object
+          required:
+            [
+              id,
+              delsummaOre,
+              rabattOre,
+              fraktOre,
+              attBetalaOre,
+              momsOre,
+              status,
+              betalningsreferens,
+              skapad,
+            ]
+          properties:
+            id: { type: string, example: b-5001 }
+            delsummaOre: { type: integer }
+            rabattOre: { type: integer }
+            fraktOre: { type: integer }
+            attBetalaOre: { type: integer }
+            momsOre: { type: integer }
+            status: { type: string, enum: [BETALD, AVBOKAD] }
+            betalningsreferens: { type: string }
+            skapad: { type: string, format: date-time }
