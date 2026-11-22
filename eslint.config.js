@@ -2,7 +2,16 @@ import js from '@eslint/js';
 import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
-  { ignores: ['node_modules', 'reports', '.stryker-tmp', 'test-results', 'playwright-report'] },
+  {
+    ignores: [
+      'node_modules',
+      'reports',
+      '.stryker-tmp',
+      'test-results',
+      'playwright-report',
+      '.arbetskopior',
+    ],
+  },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

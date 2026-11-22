@@ -6,3 +6,5 @@ reports/
 testdata/*.json
 .env
 .claude/settings.local.json
+matning/korningar/
+.arbetskopior/

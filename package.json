@@ -18,7 +18,9 @@
     "format": "prettier --write .",
     "test:tackning": "vitest run --coverage",
     "upprepa": "tsx verktyg/upprepa.ts",
-    "logg": "tsx verktyg/logg.ts"
+    "logg": "tsx verktyg/logg.ts",
+    "matning": "tsx verktyg/matning.ts",
+    "spar": "tsx verktyg/spar.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

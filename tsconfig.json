@@ -11,5 +11,5 @@
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true
   },
-  "include": ["src", "tests", "verktyg", "*.ts"]
+  "include": ["src", "tests", "verktyg", "matning", "*.ts"]
 }
