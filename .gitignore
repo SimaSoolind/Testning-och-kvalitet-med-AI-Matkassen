@@ -9,4 +9,4 @@ testdata/*.json
 matning/korningar/
 .arbetskopior/
 .DS_Store
-teori*/
+teori*/Claude outputs/
