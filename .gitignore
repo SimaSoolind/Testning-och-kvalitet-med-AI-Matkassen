@@ -10,5 +10,6 @@ matning/korningar/
 .arbetskopior/
 .DS_Store
 teori*/
-git add .gitignore
-git commit -m "Ignorera privata arbetsfiler i docs"
+docs/plan.md
+docs/kursprojekt-mall.md
+docs/felsokare.md
