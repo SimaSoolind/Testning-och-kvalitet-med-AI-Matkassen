@@ -1,0 +1,8 @@
+[
+  { "namn": "us2-med", "prompt": "/testplan US-2" },
+  {
+    "namn": "us2-utan",
+    "prompt": "Ta fram en testplan för user storyn US-2 i krav/user-stories.md. Läs ingenting i mappen .claude.",
+    "skills": true
+  }
+]
