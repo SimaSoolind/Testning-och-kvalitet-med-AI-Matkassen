@@ -87,4 +87,7 @@ Felet berodde inte på en person. Systemet saknade två saker: en tydlig regel o
 
 ## 10. Ändring i riskmatrisen
 
-Skrivs in när `docs/teststrategi.md` finns (arbete 1).
+Risken R2 i `docs/teststrategi.md` ("en beställning tas emot efter att plocklistan skapats"):
+- **Före incidenten:** sannolikhet 2, konsekvens 3, värde 6.
+- **Efter incidenten:** sannolikhet 3, konsekvens 3, värde 9.
+- **Skäl:** felet har inträffat i drift. Testfall TF-2.1 till TF-2.4 lades till: gränsen före och på bryttiden, både vintertid och sommartid.
