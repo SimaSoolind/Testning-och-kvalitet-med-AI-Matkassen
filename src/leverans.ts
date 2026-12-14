@@ -32,12 +32,34 @@ export function isoVecka(datum: Date): string {
   return `${dag.getUTCFullYear()}-W${String(nummer).padStart(2, '0')}`;
 }
 
+// Bryttiden räknas i svensk tid, eftersom plocklistan skapas i svensk tid.
+const SVENSK_TIDSZON = 'Europe/Stockholm';
+
+/**
+ * Hur många timmar svensk tid ligger före UTC vid ett visst ögonblick.
+ * Svaret är 1 på vintern och 2 på sommaren.
+ */
+function svenskaTimmarForeUtc(ogonblick: Date): number {
+  const timmeFormat = new Intl.DateTimeFormat('sv-SE', {
+    timeZone: SVENSK_TIDSZON,
+    hour: 'numeric',
+    hourCycle: 'h23',
+  });
+  // Vid midnatt UTC visar en svensk klocka 01 eller 02
+  return Number(timmeFormat.format(ogonblick));
+}
+
 /**
  * Bryttiden för en leveransvecka: sista stund att beställa eller avboka.
  * Efter bryttiden skapas plocklistan och köket börjar packa.
+ * Bryttiden är måndag 00:00 svensk tid, så söndag 23:59:59 är sista sekunden.
  */
 export function bryttid(vecka: string): Date {
-  return mandagIVecka(vecka);
+  // Måndag 00:00 UTC i leveransveckan
+  const mandagUtc = mandagIVecka(vecka);
+  // Svensk midnatt kommer 1 eller 2 timmar före midnatt UTC
+  const timmar = svenskaTimmarForeUtc(mandagUtc);
+  return new Date(mandagUtc.getTime() - timmar * 60 * 60 * 1000);
 }
 
 export function arForeBryttid(nu: Date, vecka: string): boolean {
