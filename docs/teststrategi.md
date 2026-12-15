@@ -101,7 +101,7 @@ Svaren kommer från verksamhetens åtta punkter (föreläsning 1) och från inci
 - Kan betaltjänsten strula? **Svar:** ja. En kund får aldrig debiteras två gånger.
 - När kommer flest beställningar? **Svar:** söndag kväll, ungefär en tredjedel de sista två timmarna före bryttiden.
 - **Utan svar:** betyder "söndag kl. 23.59" gränsen 23.59.00 eller måndag 00.00.00?
-- **Utan svar:** vad ska etiketten visa för en kund med ett enda namn?
+- Vad ska etiketten visa för en kund med ett enda namn? **Mitt antagande:** hela namnet med stora bokstäver, till exempel GÖRAN, 19499. Samma svar som verksamheten gav i föreläsning D3-F3.
 - **Utan svar:** ska kunder logga in? Utan inloggning kan vem som helst beställa och avboka i en annans namn (R12).
 
 ## 5. Vad agenten hittade, och vad bara verksamheten och jag hittade

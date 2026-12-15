@@ -31,7 +31,8 @@ export class Kundregister {
   registrera(ny: NyKund): Kund {
     const namn = (ny.namn ?? '').trim();
     const epost = (ny.epost ?? '').trim().toLowerCase();
-    const postnummer = ny.postnummer ?? '';
+    // Verksamheten: postnummer med mellanslag (114 55) ska godtas. Mellanslag tas bort före kontrollen.
+    const postnummer = (ny.postnummer ?? '').replaceAll(' ', '');
 
     if (namn === '') throw new Fel('NAMN_SAKNAS', 400);
     if (!EPOSTFORMAT.test(epost)) throw new Fel('OGILTIG_EPOST', 400);
@@ -75,6 +76,10 @@ export const standardregister = new Kundregister();
  */
 export function etikett(kund: Kund): string {
   const [fornamn, ...resten] = kund.namn.split(' ');
+  // Simas beslut (docs/teststrategi.md, del 4): ett enda namn skrivs helt med stora bokstäver
+  if (resten.length === 0) {
+    return `${fornamn.toUpperCase()}, ${kund.postnummer}`;
+  }
   const efternamn = resten[resten.length - 1];
   return `${fornamn[0].toUpperCase()}. ${efternamn.toUpperCase()}, ${kund.postnummer}`;
 }
